@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get a Quote</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      padding: 40px;
+    }
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      color: #2c7be5;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input, select {
+      width: 100%;
+      padding: 12px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      box-sizing: border-box;
+    }
+    button {
+      background: #2c7be5;
+      color: white;
+      border: none;
+      padding: 14px;
+      width: 100%;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+    button:hover {
+      background: #1a5edb;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Get an Instant Quote</h2>
+    <form id="quoteForm">
+      <label>Your Name</label>
+      <input type="text" name="name" placeholder="Enter your name" required>
+
+      <label>Email</label>
+      <input type="email" name="email" placeholder="Enter your email" required>
+
+      <label>Business Type</label>
+      <select name="businessType" required>
+        <option value="">Select...</option>
+        <option value="limited">Limited Company</option>
+        <option value="sole">Sole Trader</option>
+        <option value="partnership">Partnership</option>
+      </select>
+
+      <label>Monthly Transactions</label>
+      <select name="transactions" required>
+        <option value="">Select...</option>
+        <option value="0-50">0-50</option>
+        <option value="50-200">50-200</option>
+        <option value="200+">200+</option>
+      </select>
+
+      <button type="submit">Get My Quote</button>
+    </form>
+  </div>
+
+  <script>
+    const form = document.getElementById('quoteForm');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('Thank you! Your quote request has been submitted.');
+      form.reset();
+    });
+  </script>
+
+</body>
+</html>
